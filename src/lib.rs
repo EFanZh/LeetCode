@@ -2519,6 +2519,7 @@ pub mod problem_4131_decrypt_the_message;
 pub mod problem_4134_k_step_array_simulation;
 pub mod problem_4135_minimum_steps_to_target_cell;
 pub mod problem_4139_longest_subsequence_with_prime_differences_i;
+pub mod problem_4140_count_pairs_with_equal_digit_sum_and_index_gap;
 pub mod problem_4145_count_subarrays_with_exactly_two_equal_endpoints;
 pub mod problem_4148_total_character_score;
 pub mod problem_4150_count_good_arrays;
