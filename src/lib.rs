@@ -2517,6 +2517,7 @@ pub mod problem_4126_count_valid_k_distance_strings;
 pub mod problem_4127_maximum_billboard_revenue;
 pub mod problem_4131_decrypt_the_message;
 pub mod problem_4134_k_step_array_simulation;
+pub mod problem_4135_minimum_steps_to_target_cell;
 pub mod problem_4139_longest_subsequence_with_prime_differences_i;
 pub mod problem_4145_count_subarrays_with_exactly_two_equal_endpoints;
 pub mod problem_4148_total_character_score;
