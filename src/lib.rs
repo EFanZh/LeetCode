@@ -2524,6 +2524,7 @@ pub mod problem_4145_count_subarrays_with_exactly_two_equal_endpoints;
 pub mod problem_4148_total_character_score;
 pub mod problem_4150_count_good_arrays;
 pub mod problem_4153_maximum_reachable_level;
+pub mod problem_4154_permutation_difference_between_two_strings_ii;
 
 #[cfg(test)]
 mod test_utilities;
