@@ -10,7 +10,7 @@ impl Solution {
         let mut result = Vec::new();
         let mut cont = Vec::new();
 
-        'k: loop {
+        'r: loop {
             if let Some(node) = root {
                 root = node.borrow().left.clone();
 
@@ -18,7 +18,7 @@ impl Solution {
             } else {
                 // Apply continuation.
 
-                loop {
+                'k: loop {
                     match cont.pop() {
                         Some(Some(node)) => {
                             // Left continuation.
@@ -30,15 +30,17 @@ impl Solution {
                             root = node.borrow().right.clone();
                             cont.push(None);
 
-                            continue 'k;
+                            continue 'r;
                         }
                         Some(None) => {
                             // Right continuation.
+
+                            continue 'k;
                         }
                         None => {
                             // Root continuation.
 
-                            break 'k;
+                            break 'r;
                         }
                     }
                 }
