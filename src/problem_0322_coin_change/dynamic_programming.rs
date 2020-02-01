@@ -5,12 +5,12 @@ impl Solution {
         let amount = amount as usize;
         let mut cache = vec![Some(0); amount + 1];
 
-        for x in 1..=amount {
-            cache[x] = coins
+        for i in 1..=amount {
+            cache[i] = coins
                 .iter()
-                .filter_map(|c| x.checked_sub(*c as usize).and_then(|r| cache[r]))
+                .filter_map(|c| i.checked_sub(*c as usize).and_then(|r| cache[r]))
                 .min()
-                .map(|v| v + 1);
+                .map(|x| x + 1);
         }
 
         cache.last().unwrap().unwrap_or(-1)
