@@ -14,9 +14,9 @@ impl Solution {
                     }
                 }
 
-                states[node as usize] = 2;
-
                 result.push(node);
+
+                states[node as usize] = 2;
 
                 true
             }
@@ -40,6 +40,7 @@ impl Solution {
         for node in 0..num_courses {
             if !Self::is_acyclic(&graph, node, &mut states, &mut result) {
                 result.clear();
+
                 break;
             }
         }
