@@ -21,39 +21,44 @@ impl Solution {
 
         for mut node in 0..num_courses {
             'outer: loop {
-                match &mut states[node as usize] {
+                let mut iter = match &mut states[node as usize] {
                     state @ 0 => {
                         *state = 1;
 
-                        let mut iter = graph[node as usize].iter().copied();
-
-                        if let Some(next) = iter.next() {
-                            stack.push((node, iter));
-                            node = next;
-
-                            continue;
-                        }
-
-                        states[node as usize] = 2;
+                        graph[node as usize].iter().copied()
                     }
                     1 => return false,
-                    _ => {}
-                }
+                    _ => {
+                        if let Some((new_node, new_iter)) = stack.pop() {
+                            node = new_node;
+                            new_iter
+                        } else {
+                            break;
+                        }
+                    }
+                };
 
-                // Apply continuation.
+                // Return address.
 
-                while let Some((new_node, mut iter)) = stack.pop() {
+                loop {
                     if let Some(next) = iter.next() {
-                        stack.push((new_node, iter));
+                        stack.push((node, iter));
                         node = next;
 
                         continue 'outer;
                     }
 
-                    states[new_node as usize] = 2;
-                }
+                    states[node as usize] = 2;
 
-                break;
+                    // Apply continuation.
+
+                    if let Some((new_node, new_iter)) = stack.pop() {
+                        node = new_node;
+                        iter = new_iter;
+                    } else {
+                        break 'outer;
+                    }
+                }
             }
         }
 
