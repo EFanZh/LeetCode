@@ -7,7 +7,7 @@ use std::rc::Rc;
 
 impl Solution {
     fn kth_smallest_helper(root: Option<&RefCell<TreeNode>>, k: i32) -> Result<i32, i32> {
-        if let Some(node) = root {
+        root.map_or(Err(k), |node| {
             let node = node.borrow();
 
             Self::kth_smallest_helper(node.left.as_deref(), k).or_else(|x| {
@@ -17,9 +17,7 @@ impl Solution {
                     Self::kth_smallest_helper(node.right.as_deref(), x - 1)
                 }
             })
-        } else {
-            Err(k)
-        }
+        })
     }
 
     pub fn kth_smallest(root: Option<Rc<RefCell<TreeNode>>>, k: i32) -> i32 {
