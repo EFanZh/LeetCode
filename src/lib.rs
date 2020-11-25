@@ -247,6 +247,7 @@ pub mod problem_0324_wiggle_sort_ii;
 pub mod problem_0326_power_of_three;
 pub mod problem_0328_odd_even_linked_list;
 pub mod problem_0329_longest_increasing_path_in_a_matrix;
+pub mod problem_0330_patching_array;
 pub mod problem_0331_verify_preorder_serialization_of_a_binary_tree;
 pub mod problem_0332_reconstruct_itinerary;
 pub mod problem_0334_increasing_triplet_subsequence;
