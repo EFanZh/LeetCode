@@ -5,13 +5,13 @@ pub struct Solution;
 impl Solution {
     pub fn my_sqrt(x: i32) -> i32 {
         let x = x as u32;
-        let mut i = x;
+        let mut guess = x.min(46340);
 
-        while i.saturating_mul(i) > x {
-            i = (i + x / i) / 2;
+        while guess * guess > x {
+            guess = (guess + x / guess) / 2;
         }
 
-        i as _
+        guess as _
     }
 }
 
