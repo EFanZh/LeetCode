@@ -13,10 +13,10 @@ impl Solution {
         if let Some(node) = root {
             let node_ref = &mut *node.borrow_mut();
 
-            mem::swap(&mut node_ref.left, &mut node_ref.right);
-
             Self::invert_tree_helper(node_ref.left.as_deref());
             Self::invert_tree_helper(node_ref.right.as_deref());
+
+            mem::swap(&mut node_ref.left, &mut node_ref.right);
         }
     }
 
