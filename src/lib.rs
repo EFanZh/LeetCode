@@ -576,6 +576,7 @@ pub mod problem_0718_maximum_length_of_repeated_subarray;
 pub mod problem_0719_find_k_th_smallest_pair_distance;
 pub mod problem_0720_longest_word_in_dictionary;
 pub mod problem_0721_accounts_merge;
+pub mod problem_0722_remove_comments;
 pub mod problem_0724_find_pivot_index;
 pub mod problem_0725_split_linked_list_in_parts;
 pub mod problem_0726_number_of_atoms;
