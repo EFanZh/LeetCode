@@ -17,10 +17,10 @@ impl Solution {
         let mut temp = vec![0_u32; n * m];
 
         for current_max_move in (0..max_move).rev() {
-            let border = if current_max_move == max_move - 1 { 1 } else { 0 };
+            let border = u32::from(current_max_move == max_move - 1);
 
             for y in start_row.saturating_sub(current_max_move)..(start_row + current_max_move + 1).min(m) {
-                let x_max_move = current_max_move - start_row.checked_sub(y).unwrap_or_else(|| y - start_row);
+                let x_max_move = current_max_move - start_row.abs_diff(y);
 
                 for x in start_column.saturating_sub(x_max_move)..(start_column + x_max_move + 1).min(n) {
                     let top = if y == 0 { border } else { cache[n * (y - 1) + x] };
