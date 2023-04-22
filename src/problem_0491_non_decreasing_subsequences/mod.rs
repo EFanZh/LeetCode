@@ -1,4 +1,4 @@
-pub mod iterative;
+pub mod recursive;
 
 pub trait Solution {
     fn find_subsequences(nums: Vec<i32>) -> Vec<Vec<i32>>;
@@ -52,7 +52,7 @@ mod tests {
                 test_utilities::unstable_sorted(
                     S::find_subsequences(nums.to_vec())
                         .into_iter()
-                        .map(test_utilities::unstable_sorted)
+                        .map(test_utilities::unstable_sorted),
                 ),
                 expected
             );
