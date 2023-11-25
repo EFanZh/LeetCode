@@ -22,29 +22,26 @@ impl Solution {
                 graph[to as usize].push(from);
             }
 
+            let mut stack = Vec::new();
             let mut neighbors = mem::take(&mut graph[source as u32 as usize]);
 
-            if !neighbors.is_empty() {
-                let mut stack = Vec::new();
-
-                loop {
-                    for neighbor in neighbors {
-                        if neighbor == destination {
-                            return true;
-                        }
-
-                        let next_neighbors = mem::take(&mut graph[neighbor as usize]);
-
-                        if !next_neighbors.is_empty() {
-                            stack.push(next_neighbors);
-                        }
+            loop {
+                for neighbor in neighbors {
+                    if neighbor == destination {
+                        return true;
                     }
 
-                    if let Some(next_node) = stack.pop() {
-                        neighbors = next_node;
-                    } else {
-                        break;
+                    let next_neighbors = mem::take(&mut graph[neighbor as usize]);
+
+                    if !next_neighbors.is_empty() {
+                        stack.push(next_neighbors);
                     }
+                }
+
+                if let Some(next_node) = stack.pop() {
+                    neighbors = next_node;
+                } else {
+                    break;
                 }
             }
 
