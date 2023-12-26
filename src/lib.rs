@@ -1397,6 +1397,7 @@ pub mod problem_2012_sum_of_beauty_in_the_array;
 pub mod problem_2016_maximum_difference_between_increasing_elements;
 pub mod problem_2022_convert_1d_array_into_2d_array;
 pub mod problem_2027_minimum_moves_to_convert_string;
+pub mod problem_2028_find_missing_observations;
 
 #[cfg(test)]
 mod test_utilities;
