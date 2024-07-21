@@ -140,8 +140,8 @@ mod tests {
                 timestamp: 3,
             } == Item {
                 price: Reverse(2),
-                timestamp: 5
-            }
+                timestamp: 5,
+            },
         );
     }
 

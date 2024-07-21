@@ -101,8 +101,8 @@ mod tests {
                 count_count: 3,
             } == Item {
                 count: 2,
-                count_count: 5
-            }
+                count_count: 5,
+            },
         );
     }
 

@@ -119,8 +119,8 @@ mod tests {
             } == Item {
                 node: 7,
                 steps: 11,
-                price: 5
-            }
+                price: 5,
+            },
         );
     }
 

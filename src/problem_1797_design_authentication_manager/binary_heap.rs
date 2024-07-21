@@ -143,8 +143,8 @@ mod tests {
                 token_id: Rc::from("foo"),
             } == Item {
                 expiration_time: 2,
-                token_id: Rc::from("bar")
-            }
+                token_id: Rc::from("bar"),
+            },
         );
     }
 

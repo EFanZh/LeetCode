@@ -154,8 +154,8 @@ mod tests {
             } == QueueItem {
                 max_height: 3,
                 row: 11,
-                column: 13
-            }
+                column: 13,
+            },
         );
     }
 

@@ -43,8 +43,8 @@ mod tests {
                     target,
                     &MountainArray {
                         data: mountain_arr,
-                        remaining_get_calls: Cell::new(100)
-                    }
+                        remaining_get_calls: Cell::new(100),
+                    },
                 ),
                 expected,
             );
