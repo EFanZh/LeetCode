@@ -2492,6 +2492,7 @@ pub mod problem_4113_game_of_divisible_sums;
 pub mod problem_4116_assign_umbrella_on_rainy_days;
 pub mod problem_4117_minimum_range_after_sum_operations;
 pub mod problem_4120_count_dominant_elements;
+pub mod problem_4125_find_the_mirror_exception;
 
 #[cfg(test)]
 mod test_utilities;
