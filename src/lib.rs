@@ -2493,6 +2493,7 @@ pub mod problem_4116_assign_umbrella_on_rainy_days;
 pub mod problem_4117_minimum_range_after_sum_operations;
 pub mod problem_4120_count_dominant_elements;
 pub mod problem_4125_find_the_mirror_exception;
+pub mod problem_4126_count_valid_k_distance_strings;
 
 #[cfg(test)]
 mod test_utilities;
