@@ -2496,6 +2496,7 @@ pub mod problem_4120_count_dominant_elements;
 pub mod problem_4121_minimum_cost_to_make_all_array_elements_equal;
 pub mod problem_4125_find_the_mirror_exception;
 pub mod problem_4126_count_valid_k_distance_strings;
+pub mod problem_4127_maximum_billboard_revenue;
 
 #[cfg(test)]
 mod test_utilities;

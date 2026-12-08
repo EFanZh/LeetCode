@@ -6,6 +6,9 @@ publish = false
 rust-version = "1.99"
 version = "0.1.0"
 
+[profile.dev]
+debug = false
+
 [workspace]
 members = ["tools/check-cpp-code-format", "tools/progress-tracker", "xtask"]
 
