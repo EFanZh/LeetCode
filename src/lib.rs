@@ -1919,6 +1919,7 @@ pub mod problem_2562_find_the_array_concatenation_value;
 pub mod problem_2563_count_the_number_of_fair_pairs;
 pub mod problem_2564_substring_xor_queries;
 pub mod problem_2566_maximum_difference_by_remapping_a_digit;
+pub mod problem_2567_minimum_score_by_changing_two_elements;
 pub mod problem_2568_minimum_impossible_or;
 pub mod problem_2570_merge_two_2d_arrays_by_summing_values;
 pub mod problem_2571_minimum_operations_to_reduce_an_integer_to_0;
