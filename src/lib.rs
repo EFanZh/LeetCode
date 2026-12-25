@@ -2321,6 +2321,7 @@ pub mod problem_3532_path_existence_queries_in_a_graph_i;
 pub mod problem_3536_maximum_product_of_two_digits;
 pub mod problem_3537_fill_a_special_grid;
 pub mod problem_3541_find_most_frequent_vowel_and_consonant;
+pub mod problem_3542_minimum_operations_to_convert_all_elements_to_zero;
 pub mod problem_3545_minimum_deletions_for_at_most_k_distinct_characters;
 pub mod problem_3546_equal_sum_grid_partition_i;
 pub mod problem_3550_smallest_index_with_digit_sum_equal_to_index;
