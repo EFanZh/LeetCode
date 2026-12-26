@@ -1949,6 +1949,7 @@ pub mod problem_2605_form_smallest_number_from_two_digit_arrays;
 pub mod problem_2606_find_the_substring_with_maximum_cost;
 pub mod problem_2609_find_the_longest_balanced_substring_of_a_binary_string;
 pub mod problem_2610_convert_an_array_into_a_2d_array_with_conditions;
+pub mod problem_2611_mice_and_cheese;
 pub mod problem_2614_prime_in_diagonal;
 pub mod problem_2615_sum_of_distances;
 pub mod problem_2639_find_the_width_of_columns_of_a_grid;
