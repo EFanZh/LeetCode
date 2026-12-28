@@ -2516,6 +2516,7 @@ pub mod problem_4127_maximum_billboard_revenue;
 pub mod problem_4131_decrypt_the_message;
 pub mod problem_4134_k_step_array_simulation;
 pub mod problem_4139_longest_subsequence_with_prime_differences_i;
+pub mod problem_4148_total_character_score;
 
 #[cfg(test)]
 mod test_utilities;
