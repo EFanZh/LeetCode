@@ -2012,6 +2012,7 @@ pub mod problem_2779_maximum_beauty_of_an_array_after_applying_operation;
 pub mod problem_2780_minimum_index_of_a_valid_split;
 pub mod problem_2784_check_if_array_is_good;
 pub mod problem_2785_sort_vowels_in_a_string;
+pub mod problem_2787_ways_to_express_an_integer_as_sum_of_powers;
 pub mod problem_2788_split_strings_by_separator;
 pub mod problem_2789_largest_element_in_an_array_after_merge_operations;
 pub mod problem_2798_number_of_employees_who_met_the_target;
